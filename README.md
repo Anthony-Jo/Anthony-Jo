@@ -3,7 +3,7 @@
 **기기와 맞닿은 Android 앱을 혼자 끝까지 만드는 개발자**입니다.
 RF 하드웨어와 펌웨어에서 출발해, 지금은 교육용 AOSP 기기 앱을 기획 해석부터 릴리즈·현장 핫픽스까지 단독으로 맡고 있습니다.
 
-📂 **포트폴리오:** [anthony-jo.github.io](https://anthony-jo.github.io) · [PDF 내려받기](https://anthony-jo.github.io/assets/portfolio-2026.pdf)
+📂 **포트폴리오:** [anthony-jo.github.io](https://anthony-jo.github.io) · [PDF 내려받기](https://anthony-jo.github.io/assets/portfolio-2026.pdf)  
 📮 **Email:** zamake@naver.com
 
 ---
