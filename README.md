@@ -24,5 +24,15 @@ RF 하드웨어와 펌웨어에서 출발해, 지금은 교육용 AOSP 기기 �
 | 캐시멜로 | 5개국 핀테크 환전 앱. Java→Kotlin, MVP 전환, 신분증 OCR·NFC, 해외 ATM 출금 |
 | 위자드랩 | 휴이노 MEMO(BLE 웨어러블), LG Candy(피트니스), 현대케피코 Molda(공유 전기오토바이) |
 
+#### 개인 프로젝트
+**[Tintly](https://github.com/Anthony-Jo/tintly)** · 실시간 카메라 필터 앱 (Android) · 2026.12 – 진행 중  
+2026.02 채용 과제(3일)로 만든 XML 기반 필터 카메라를 개인 프로젝트로 다시 짓는 중. 업무와 같은 방식(작업지시서 → 검증문서 → AI 에이전트 구현 → 직접 검증)으로 진행하고 문서를 저장소 `docs/`에 공개합니다.
+- UI를 Jetpack Compose로 전면 전환 (StateFlow, DataStore로 마지막 필터·카메라 복원)
+- 필터 정의를 순수 Kotlin 모듈(`:filter-core`)로 분리, 생성 GLSL을 기존 셰이더와 비교하는 테스트로 색 불변 보장
+- 필터 적용 사진 촬영·저장 (미리보기와 같은 색, MediaStore), 필터 버튼에 실제 사진을 필터로 렌더링한 미리보기 적용
+- 테스트 50개 통과, Galaxy Z Flip5 실기기 회귀 · 필터 6종 모두 약 30fps, 프레임당 렌더 약 1ms
+
+`Kotlin` `Jetpack Compose` `CameraX` `OpenGL ES (GLSL)` `StateFlow` `DataStore` `Robolectric`
+
 #### 기술
 `Kotlin` `Java` `Coroutines` `Retrofit/OkHttp` `Socket.IO` `Media3/ExoPlayer` `Canvas/Bitmap` `BLE` `MQTT` `React` `TypeScript` `STM32/AVR`
