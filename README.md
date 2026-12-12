@@ -23,7 +23,7 @@ RF 하드웨어와 펌웨어에서 출발해, 지금은 교육용 AOSP 기기 �
 | 톡톡보드 Android | 전자칠판 판서 엔진 내재화, 멀티터치 10포인트, 분할·미러링, PDF 메모리 관리 |
 | 트니트니 체조놀이 | 어린이 체조 영상 앱을 첫 커밋부터 상용 버전까지. ExoPlayer·Mux 전환과 재생 품질 계측(시작 중앙값 1.7초·재생 실패율 1.58%, 최근 30일), 5개 언어 음성 안내 |
 | 캐시멜로 | 5개국 핀테크 환전 앱. Java→Kotlin, MVP 전환, 신분증 OCR·NFC, 해외 ATM 출금 |
-| 위자드랩 | 휴이노 MEMO(BLE 웨어러블), LG Candy(피트니스), 현대케피코 Molda(공유 전기오토바이) |
+| 위자드랩 | 휴이노 MEMO(BLE 웨어러블), LG Candy(Lifit) App(피트니스), 현대케피코 Molda(공유 전기오토바이) |
 
 #### 개인 프로젝트
 **[Tintly](https://github.com/Anthony-Jo/tintly)** · 실시간 카메라 필터 앱 (Android) · 2026.12 – 진행 중  
