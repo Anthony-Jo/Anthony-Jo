@@ -26,14 +26,14 @@ RF 하드웨어와 펌웨어에서 출발해, 지금은 교육용 AOSP 기기 �
 | 위자드랩 | 휴이노 MEMO(BLE 웨어러블), LG Candy(Lifit) App(피트니스), 현대케피코 Molda(공유 전기오토바이) |
 
 #### 개인 프로젝트
-**[Tintly](https://github.com/Anthony-Jo/tintly)** · 실시간 카메라 필터 앱 (Android) · 2026.12 – 진행 중  
-2026.02 채용 과제(3일)로 만든 XML 기반 필터 카메라를 개인 프로젝트로 다시 짓는 중. 업무와 같은 방식(작업지시서 → 검증문서 → AI 에이전트 구현 → 직접 검증)으로 진행하고 문서를 저장소 `docs/`에 공개합니다.
-- UI를 Jetpack Compose로 전면 전환 (StateFlow, DataStore로 마지막 필터·카메라 복원)
-- 필터 정의를 순수 Kotlin 모듈(`:filter-core`)로 분리, 생성 GLSL을 기존 셰이더와 비교하는 테스트로 색 불변 보장
-- 필터 적용 사진 촬영·저장 (미리보기와 같은 색, MediaStore), 필터 버튼에 실제 사진을 필터로 렌더링한 미리보기 적용
-- 테스트 50개 통과, Galaxy Z Flip5 실기기 회귀 · 필터 6종 모두 약 30fps, 프레임당 렌더 약 1ms
+**[Tintly](https://github.com/Anthony-Jo/tintly)** · 실시간 카메라 필터 앱 (Android·iOS) · 2026.12 – 진행 중  
+출발점은 2026.02 채용 과제(3일)입니다. 업무와 같은 방식(작업지시서 → 검증문서 → AI 에이전트 구현 → 직접 검증)으로 진행하고 문서를 저장소 `docs/`에 공개합니다.
+- 화면·상태·설정을 Kotlin Multiplatform 공통 모듈로 공유하고, 카메라와 GPU 렌더링만 플랫폼별로 분리
+- 필터 셰이더 본문 하나를 OpenGL ES와 Metal 양쪽에서 컴파일, iPhone 14 Pro·Galaxy A32에서 기준값과 최대 1/255 차이
+- 필터가 적용된 사진을 두 플랫폼에서 촬영·저장
+- 테스트 Android·JVM 56개, iOS 시뮬레이터 44개 통과 · iPhone 14 Pro에서 필터 6종 모두 30fps
 
-`Kotlin` `Jetpack Compose` `CameraX` `OpenGL ES (GLSL)` `StateFlow` `DataStore` `Robolectric`
+`Kotlin Multiplatform` `Compose Multiplatform` `CameraX` `OpenGL ES` `Swift` `AVFoundation` `Metal` `Koin`
 
 #### 기술
 `Kotlin` `Java` `Coroutines` `Retrofit/OkHttp` `Socket.IO` `Media3/ExoPlayer` `Canvas/Bitmap` `BLE` `MQTT` `React` `TypeScript` `STM32/AVR`
