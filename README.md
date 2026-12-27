@@ -28,10 +28,10 @@ RF 하드웨어와 펌웨어에서 출발해, 지금은 교육용 AOSP 기기 �
 #### 개인 프로젝트
 **[Tintly](https://github.com/Anthony-Jo/tintly)** · 실시간 카메라 필터 앱 (Android·iOS) · 2026.12 – 진행 중  
 출발점은 2026.02 채용 과제(3일)입니다. 업무와 같은 방식(작업지시서 → 검증문서 → AI 에이전트 구현 → 직접 검증)으로 진행하고 문서를 저장소 `docs/`에 공개합니다.
-- 화면·상태·설정을 Kotlin Multiplatform 공통 모듈로 공유하고, 카메라와 GPU 렌더링만 플랫폼별로 분리
+- 화면·상태·설정을 Kotlin Multiplatform 공통 모듈로 공유하고, 카메라·GPU 렌더링·사진 저장처럼 플랫폼 API가 필요한 부분만 분리
 - 필터 셰이더 본문 하나를 OpenGL ES와 Metal 양쪽에서 컴파일, iPhone 14 Pro·Galaxy A32에서 기준값과 최대 1/255 차이
-- 필터가 적용된 사진을 두 플랫폼에서 촬영·저장
-- 테스트 Android·JVM 56개, iOS 시뮬레이터 44개 통과 · iPhone 14 Pro에서 필터 6종 모두 30fps
+- 촬영할 때 렌더링 스레드가 멈추는 시간을 Galaxy A34 약 20ms → 1ms, iPhone 14 Pro 약 32ms → 0.5ms로 단축
+- Android APK 12.8MB → 2.0MB(84% 감소) · 테스트 Android·JVM 60개, iOS 시뮬레이터 49개 통과
 
 `Kotlin Multiplatform` `Compose Multiplatform` `CameraX` `OpenGL ES` `Swift` `AVFoundation` `Metal` `Koin`
 
